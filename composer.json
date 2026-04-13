@@ -1,0 +1,29 @@
+{
+    "name": "pixelbrackets/typo3-suggest-deepl-field-config",
+    "description": "TYPO3 command suggesting TCA text fields likely missing a DeepL translation configuration",
+    "license": "GPL-2.0-or-later",
+    "type": "typo3-cms-extension",
+    "authors": [
+        {
+            "name": "Dan Kleine",
+            "email": "dan.kleine@xima.de",
+            "homepage": "https://pixelbrackets.de",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "typo3/cms-core": "^12.4 || ^13.4 || ^14.0",
+        "web-vision/deepltranslate-core": "^5.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pixelbrackets\\SuggestDeeplFields\\": "src/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "suggest_deepl_field_config"
+        }
+    }
+}

@@ -1,0 +1,5 @@
+services:
+  Pixelbrackets\SuggestDeeplFields\Command\SuggestDeeplFieldConfigCommand:
+    tags:
+      - name: console.command
+        command: 'deepl:suggestfieldconfig'
