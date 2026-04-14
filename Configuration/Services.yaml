@@ -3,3 +3,4 @@ services:
     tags:
       - name: console.command
         command: 'deepl:suggestfieldconfig'
+        description: 'Suggest text fields likely missing from DeepL translation configuration'
